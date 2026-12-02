@@ -1,0 +1,7 @@
+# This repository contains no website source code or build tooling
+# (no package.json, framework, or HTML files) — only a shortcut (.url)
+# to the LAYERY Google Sites page. There is nothing to compile, so
+# Netlify publishes the repository root as-is with no build command.
+[build]
+  publish = "."
+  command = ""
